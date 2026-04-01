@@ -1,0 +1,12 @@
+ci ktorzy sa zalogowani maja promocje np 10% zeby zdobyc stalych klientow
+
+muszą byc sesje lepiej (nie LocalStorage)
+
+wszystjko liczyc w PHPie obliczamy w locie
+
+hashowanie hasel musi byc
+
+ochrona przed sql injection (raczej niewymagane bo nie umiemy, wiec zostawiamy)
+
+korzystac z AI w interfejsie (np. do kolorow itp.)
+
